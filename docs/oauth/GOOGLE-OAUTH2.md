@@ -13,4 +13,4 @@ Plio backend uses [drf-social-oauth2](https://github.com/wagber/drf-social-oauth
     ```
 
 ### Set up API client credentials
-Refer to the REST API guide to [create API client credentials](../REST-API.md/#creating-api-credentials) from the Django Admin Dashboard.
+You can auto-create the default OAuth2 client application using `python manage.py createoauth2application` (see [Environment Variables](../ENV.md#oauth2-client-credentials) for `DEFAULT_OAUTH2_CLIENT_SETUP`, `DEFAULT_OAUTH2_CLIENT_ID`, and `DEFAULT_OAUTH2_CLIENT_SECRET`), or refer to the REST API guide to [create API client credentials](../REST-API.md/#creating-api-credentials) from the Django Admin Dashboard.
